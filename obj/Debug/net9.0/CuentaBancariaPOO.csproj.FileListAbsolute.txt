@@ -1,0 +1,14 @@
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\bin\Debug\net9.0\CuentaBancariaPOO.exe
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\bin\Debug\net9.0\CuentaBancariaPOO.deps.json
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\bin\Debug\net9.0\CuentaBancariaPOO.runtimeconfig.json
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\bin\Debug\net9.0\CuentaBancariaPOO.dll
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\bin\Debug\net9.0\CuentaBancariaPOO.pdb
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\obj\Debug\net9.0\CuentaBancariaPOO.GeneratedMSBuildEditorConfig.editorconfig
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\obj\Debug\net9.0\CuentaBancariaPOO.AssemblyInfoInputs.cache
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\obj\Debug\net9.0\CuentaBancariaPOO.AssemblyInfo.cs
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\obj\Debug\net9.0\CuentaBancariaPOO.csproj.CoreCompileInputs.cache
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\obj\Debug\net9.0\CuentaBancariaPOO.dll
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\obj\Debug\net9.0\refint\CuentaBancariaPOO.dll
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\obj\Debug\net9.0\CuentaBancariaPOO.pdb
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\obj\Debug\net9.0\CuentaBancariaPOO.genruntimeconfig.cache
+F:\Diseno Web\Aprendizaje de C# .NET\CuentaBancariaPOO\CuentaBancariaPOO\obj\Debug\net9.0\ref\CuentaBancariaPOO.dll
